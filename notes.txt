@@ -1,0 +1,5 @@
+Git Version Control Notes
+=========================
+- Git tracks changes in project files
+- Use branches to work on features separately
+- Merge branches to combine changes
